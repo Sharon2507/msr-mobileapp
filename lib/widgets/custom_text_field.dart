@@ -1,0 +1,4 @@
+import 'package:flutter/material.dart';
+import '../core/utils/localization.dart';
+class CustomTextField extends StatelessWidget { final String hint; final IconData? icon; final TextEditingController? controller; final String? Function(String?)? validator; final bool obscure; final TextInputType keyboardType; final Widget? suffix; final int maxLines; const CustomTextField({super.key,required this.hint,this.icon,this.controller,this.validator,this.obscure=false,this.keyboardType=TextInputType.text,this.suffix,this.maxLines=1});
+ @override Widget build(BuildContext context)=>TextFormField(controller:controller,validator:(value){final message=validator?.call(value);return message==null?null:context.tr(message);},obscureText:obscure,keyboardType:keyboardType,maxLines:maxLines,decoration:InputDecoration(hintText:context.tr(hint),prefixIcon:icon==null?null:Icon(icon),suffixIcon:suffix)); }

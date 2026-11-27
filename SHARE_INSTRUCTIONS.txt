@@ -1,0 +1,11 @@
+MSR News Flutter Project
+
+To open and run the project:
+1. Install Flutter and a supported editor/platform toolchain.
+2. Extract this ZIP.
+3. Open a terminal in the extracted project folder.
+4. Run: flutter pub get
+5. Run: flutter run -d chrome
+   Or choose an installed Android/iOS/desktop device.
+
+The archive contains the app source, assets, dependency manifests, tests, and Flutter platform project files. Generated build/cache files and machine-specific paths are excluded. The app currently uses frontend/mock data where backend services have not yet been connected.
